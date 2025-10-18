@@ -1,6 +1,16 @@
 fastapi
- uvicorn
- sqlalchemy
-  alembic 
-  psycopg2-binary
+uvicorn
+sqlalchemy
+alembic 
+psycopg2-binary
+pydantic
+pydantic[email]
+pydantic-extra-types
 email-validator
+python-jose
+python-multipart
+passlib[bcrypt]
+python-dotenv
+typing-extensions
+pytest
+httpx
